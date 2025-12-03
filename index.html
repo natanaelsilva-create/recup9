@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>20 Exercícios de Matemática</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI',Arial,sans-serif; }
+        body { background:#f5f5f5; color:#333; padding:10px; max-width:800px; margin:0 auto; font-size:14px; }
+        .header { text-align:center; margin-bottom:15px; padding-bottom:10px; border-bottom:2px solid #4a6fa5; }
+        h1 { color:#2c3e50; font-size:1.5rem; margin-bottom:5px; }
+        .page { background:white; padding:15px; margin-bottom:20px; border-radius:5px; box-shadow:0 2px 5px rgba(0,0,0,0.1); }
+        .exercise { margin-bottom:20px; padding-bottom:15px; border-bottom:1px dashed #ddd; }
+        .exercise:last-child { border-bottom:none; }
+        .question { font-weight:bold; margin-bottom:8px; }
+        .answer { background:#f9f9f9; padding:5px 8px; border:1px solid #ddd; border-radius:3px; min-height:24px; margin-top:5px; font-size:0.9rem; }
+        .number { display:inline-block; background:#4a6fa5; color:white; width:24px; height:24px; text-align:center; line-height:24px; border-radius:50%; font-size:0.8rem; margin-right:5px; }
+        .tabs { display:flex; margin-bottom:15px; }
+        .tab { flex:1; text-align:center; padding:8px; background:#e0e0e0; cursor:pointer; border:1px solid #ccc; }
+        .tab.active { background:#4a6fa5; color:white; }
+        .tab-content { display:none; }
+        .tab-content.active { display:block; }
+        .gabarito-answer { background:#e8f5e8; padding:6px 10px; margin:5px 0; border-left:3px solid #4CAF50; font-size:0.9rem; }
+        .instructions { background:#e8f4fc; padding:8px; margin:10px 0; font-size:0.85rem; border-radius:3px; }
+        .space { background:#f9f9f9; padding:10px; margin:15px 0; border:1px dashed #ccc; min-height:60px; font-size:0.85rem; }
+        @media print {
+            .tabs, .instructions { display:none; }
+            .tab-content { display:block !important; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>20 EXERCÍCIOS DE MATEMÁTICA</h1>
+        <div style="font-size:0.85rem; color:#666;">Página única com questões e gabarito</div>
+    </div>
+    
+    <div class="tabs">
+        <div class="tab active" onclick="showTab('questoes')">QUESTÕES</div>
+        <div class="tab" onclick="showTab('gabarito')">GABARITO</div>
+        <div class="tab" onclick="showTab('calculo')">ESPAÇO PARA CÁLCULOS</div>
+    </div>
+    
+    <!-- PÁGINA DE QUESTÕES -->
+    <div id="questoes" class="tab-content active page">
+        <div class="instructions"><strong>Instruções:</strong> Resolva os exercícios abaixo. Use os espaços em branco para as respostas.</div>
+        
+        <div class="exercise">
+            <div class="question"><span class="number">1</span> Volume: bloco 8×5×3 cm</div>
+            <div class="answer" contenteditable="true">V = ______ cm³</div>
+        </div>
+        <div class="exercise">
+            <div class="question"><span class="number">2</span> Volume: cubo aresta 1,2 m (em litros)</div>
+            <div class="answer" contenteditable="true">V = ______ m³ = ______ L</div>
+        </div>
+        <div class="exercise">
+            <div class="question"><span class="number">3</span> Táxi: R$5,80 + R$3,40/km. Custo 18 km?</div>
+            <div class="answer" contenteditable="true">C(x) = ______ + ______x; C(18) = R$ ______</div>
+        </div>
+        <div class="exercise">
+            <div class="question"><span class="number">4</span> f(x)=2x²-8x+6. f(0), f(2), f(3)</div>
+            <div class="answer" contenteditable="true">f(0)=______, f(2)=______, f(3)=______</div>
+        </div>
+        <div class="exercise">
+            <div class="question"><span class="number">5</span> Média, moda, mediana: {12,15,12,18,20,12,15,16}</div>
+            <div class="answer" contenteditable="true">Média=______; Moda=______; Mediana=______</div>
+        </div>
+        <div class="exercise">
+            <div class="question"><span class="number">6</span> Área: terreno 32×25 m</div>
+            <div class="answer" contenteditable="true">A = ______ m²</div>
+        </div>
+        <div class="exercise">
+            <div class="question"><span class="number">7</span> 4 kg → R$36,00; 11 kg → ?</div>
+            <div class="answer" contenteditable="true">11 kg = R$ ______</div>
+        </div>
+        <div class="exercise">
+            <div class="question"><span class="number">8</span> Juros: C=R$3.200; i=2,5% a.m.; t=10 meses</div>
+            <div class="answer" contenteditable="true">J = ______ × ______ × ______ = R$ ______</div>
+        </div>
+        <div class="exercise">
+            <div class="question"><span class="number">9</span> Pitágoras: catetos 5 cm e 12 cm</div>
+            <div class="answer" contenteditable="true">a² = ______ + ______ = ______ → a = ______ cm</div>
+        </div>
+        <div class="exercise">
+            <div class="question"><span class="number">10</span> 40% de 480 alunos</div>
+            <div class="answer" contenteditable="true">40% de 480 = ______ meninas</div>
+        </div>
+        <div class="exercise">
+            <div class="question"><span class="number">11</span> Volume: bloco 15×8×4 cm</div>
+            <div class="answer" contenteditable="true">V = ______ cm³</div>
+        </div>
+        <div class="exercise">
+            <div class="question"><span class="number">12</span> Volume: cubo aresta 0,7 m (em litros)</div>
+            <div class="answer" contenteditable="true">V = ______ m³ = ______ L</div>
+        </div>
+        <div class="exercise">
+            <div class="question"><span class="number">13</span> App: R$6,00 + R$2,80/km. Custo 22 km?</div>
+            <div class="answer" contenteditable="true">C(x) = ______ + ______x; C(22) = R$ ______</div>
+        </div>
+        <div class="exercise">
+            <div class="question"><span class="number">14</span> f(x)=-x²+4x-3. f(0), f(1), f(2)</div>
+            <div class="answer" contenteditable="true">f(0)=______, f(1)=______, f(2)=______</div>
+        </div>
+        <div class="exercise">
+            <div class="question"><span class="number">15</span> Média, moda, mediana: {8,10,8,12,15,10,8,11,14}</div>
+            <div class="answer" contenteditable="true">Média=______; Moda=______; Mediana=______</div>
+        </div>
+        <div class="exercise">
+            <div class="question"><span class="number">16</span> Área: campo 110×75 m</div>
+            <div class="answer" contenteditable="true">A = ______ m²</div>
+        </div>
+        <div class="exercise">
+            <div class="question"><span class="number">17</span> 7 m → R$84,00; 13 m → ?</div>
+            <div class="answer" contenteditable="true">13 m = R$ ______</div>
+        </div>
+        <div class="exercise">
+            <div class="question"><span class="number">18</span> Juros: C=R$1.800; i=4% a.m.; t=6 meses</div>
+            <div class="answer" contenteditable="true">J = ______ × ______ × ______ = R$ ______</div>
+        </div>
+        <div class="exercise">
+            <div class="question"><span class="number">19</span> Pitágoras: catetos 8 cm e 15 cm</div>
+            <div class="answer" contenteditable="true">a² = ______ + ______ = ______ → a = ______ cm</div>
+        </div>
+        <div class="exercise">
+            <div class="question"><span class="number">20</span> 36% de 75.000 habitantes</div>
+            <div class="answer" contenteditable="true">36% de 75.000 = ______ habitantes</div>
+        </div>
+    </div>
+    
+    <!-- PÁGINA DO GABARITO -->
+    <div id="gabarito" class="tab-content page">
+        <div class="instructions"><strong>GABARITO:</strong> Respostas dos exercícios</div>
+        
+        <div class="gabarito-answer"><strong>1.</strong> V = 8×5×3 = 120 cm³</div>
+        <div class="gabarito-answer"><strong>2.</strong> V = 1,2³ = 1,728 m³ = 1.728 L</div>
+        <div class="gabarito-answer"><strong>3.</strong> C(x)=5,80+3,40x; C(18)=5,80+3,40×18=5,80+61,20=R$67,00</div>
+        <div class="gabarito-answer"><strong>4.</strong> f(0)=6, f(2)=-2, f(3)=0</div>
+        <div class="gabarito-answer"><strong>5.</strong> Média=15, Moda=12, Mediana=15</div>
+        <div class="gabarito-answer"><strong>6.</strong> A = 32×25 = 800 m²</div>
+        <div class="gabarito-answer"><strong>7.</strong> 11 kg = R$99,00</div>
+        <div class="gabarito-answer"><strong>8.</strong> J = 3200×0,025×10 = R$800,00</div>
+        <div class="gabarito-answer"><strong>9.</strong> a²=5²+12²=25+144=169 → a=13 cm</div>
+        <div class="gabarito-answer"><strong>10.</strong> 40% de 480 = 192 meninas</div>
+        <div class="gabarito-answer"><strong>11.</strong> V = 15×8×4 = 480 cm³</div>
+        <div class="gabarito-answer"><strong>12.</strong> V = 0,7³ = 0,343 m³ = 343 L</div>
+        <div class="gabarito-answer"><strong>13.</strong> C(x)=6,00+2,80x; C(22)=6,00+2,80×22=6,00+61,60=R$67,60</div>
+        <div class="gabarito-answer"><strong>14.</strong> f(0)=-3, f(1)=0, f(2)=1</div>
+        <div class="gabarito-answer"><strong>15.</strong> Média≈10,67; Moda=8; Mediana=10</div>
+        <div class="gabarito-answer"><strong>16.</strong> A = 110×75 = 8.250 m²</div>
+        <div class="gabarito-answer"><strong>17.</strong> 13 m = R$156,00</div>
+        <div class="gabarito-answer"><strong>18.</strong> J = 1800×0,04×6 = R$432,00</div>
+        <div class="gabarito-answer"><strong>19.</strong> a²=8²+15²=64+225=289 → a=17 cm</div>
+        <div class="gabarito-answer"><strong>20.</strong> 36% de 75.000 = 27.000 habitantes</div>
+        
+        <div style="margin-top:20px; padding:10px; background:#f0f8ff; border-radius:3px; font-size:0.9rem;">
+            <strong>FÓRMULAS ÚTEIS:</strong><br>
+            • Volume bloco: V=C×L×A • Volume cubo: V=a³ • 1 m³=1000 L<br>
+            • Função afim: f(x)=ax+b • Juros: J=C×i×t • Área retângulo: A=b×h<br>
+            • Pitágoras: a²=b²+c² • Porcentagem: p% de N = (p/100)×N
+        </div>
+    </div>
+    
+    <!-- ESPAÇO PARA CÁLCULOS -->
+    <div id="calculo" class="tab-content page">
+        <div class="instructions"><strong>ESPAÇO PARA CÁLCULOS:</strong> Utilize esta área para desenvolver as resoluções</div>
+        <div class="space" contenteditable="true" style="min-height:400px;">
+            <div style="color:#888; font-style:italic;">
+                Exemplo: Para o exercício 1:<br>
+                V = 8 × 5 × 3 = 40 × 3 = 120 cm³<br><br>
+                Para o exercício 2:<br>
+                V = a³ = (1,2)³ = 1,2 × 1,2 × 1,2 = 1,44 × 1,2 = 1,728 m³<br>
+                Em litros: 1,728 × 1000 = 1.728 L<br><br>
+                Escreva seus cálculos aqui...
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        function showTab(tabName) {
+            // Remove classe active de todas as tabs
+            document.querySelectorAll('.tab').forEach(tab => tab.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+            
+            // Adiciona classe active à tab clicada
+            document.querySelector(`[onclick="showTab('${tabName}')"]`).classList.add('active');
+            document.getElementById(tabName).classList.add('active');
+        }
+        
+        // Para impressão, mostra tudo
+        window.addEventListener('beforeprint', function() {
+            document.querySelectorAll('.tab-content').forEach(content => content.style.display = 'block');
+        });
+    </script>
+</body>
+</html>
